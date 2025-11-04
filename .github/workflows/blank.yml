@@ -1,0 +1,33 @@
+
+import 'package:flutter/material.dart';
+void main() {
+  runApp(MyApp());
+}
+class MyApp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'سليل',
+      home: Scaffold(
+        appBar: AppBar(
+          title: Text('سليل'),
+        ),
+        body: Center(
+          child: Text('مرحبا بك في سليل'),
+        ),
+      ),
+    );
+  }
+}
+```
+**كود pubspec.yaml:**
+```yml
+name: salil_app
+description: تطبيق سليل للبحث عن صيدليات الحراسة
+version: 1.0.0+1
+environment:
+  sdk: ">=2.12.0 <3.0.0"
+dependencies:
+  flutter:
+    sdk: flutterto build,
+          echo test, and deploy your project.
